@@ -2,6 +2,7 @@ this is the Kernel of Windows 11.
 
 
 CODE:
+
 `// Windows 11`
 `findcpu Mos 2502`
 `orelse`
